@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+pushd $PROJECT_ROOT
+uvx --with ./lib pdoc lazy_python_lib
+popd

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+pushd $PROJECT_ROOT
+uvx ruff check --fix .
+popd
+

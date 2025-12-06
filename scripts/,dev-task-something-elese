@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+pushd $PROJECT_ROOT
+uv run py_scripts/dev_task_something_else.py
+popd

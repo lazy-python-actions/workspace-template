@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+pushd $PROJECT_ROOT
+uv run pytest lib/tests
+popd
